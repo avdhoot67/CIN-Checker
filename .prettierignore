@@ -1,0 +1,6 @@
+dist
+coverage
+node_modules
+docs
+ai-chats
+src/data/nic2008.json

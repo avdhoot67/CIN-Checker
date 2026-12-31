@@ -1,0 +1,45 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 36px;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.button:hover:not(:disabled) {
+  background-color: var(--color-surface-subtle);
+  border-color: var(--color-ink-muted);
+}
+
+.fallbackText {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-xs);
+  color: var(--color-invalid-ink);
+}
+
+@media (max-width: 767px) {
+  .wrapper {
+    flex: 1 1 auto;
+  }
+
+  .button {
+    min-height: 44px;
+    width: 100%;
+  }
+}
