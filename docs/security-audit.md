@@ -31,7 +31,7 @@
 
 ## 3. CSV Formula Injection & Export Safety Audit
 
-Inspected [src/utils/csvSerialize.ts](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/src/utils/csvSerialize.ts) and [src/services/formatResults.ts](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/src/services/formatResults.ts):
+Inspected [src/utils/csvSerialize.ts](../src/utils/csvSerialize.ts) and [src/services/formatResults.ts](../src/services/formatResults.ts):
 
 - **Trigger Coverage:** Neutralizes any cell matching `/^[ \t\r\n\u00A0]*[=+\-@\t\r\n]/` by prepending a single quote (`'`) **before** RFC-4180 field quoting.
 - **Phase 4 Hardening Fix (`PROD-06`):** Extended leading-whitespace matching to include Unicode non-breaking space (`\u00A0`) so NBSP-prefixed formulas copied from PDFs/Word documents (e.g. `\u00A0=CMD()`) are neutralized in the `Raw Input` column as well as the normalized column.
@@ -75,7 +75,7 @@ Executed directly on this workspace:
 
 ## 6. Configured Vercel HTTP Security Headers
 
-Because `frame-ancestors` and several security directives are ignored inside `<meta http-equiv="Content-Security-Policy">`, all production headers are configured in [vercel.json](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/vercel.json):
+Because `frame-ancestors` and several security directives are ignored inside `<meta http-equiv="Content-Security-Policy">`, all production headers are configured in [vercel.json](../vercel.json):
 
 ```text
 Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
@@ -87,4 +87,4 @@ Cross-Origin-Opener-Policy: same-origin
 Cross-Origin-Resource-Policy: same-origin
 ```
 
-Full deployment details are provided in [docs/deployment-guide.md](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/docs/deployment-guide.md).
+Full deployment details are provided in [docs/deployment-guide.md](./deployment-guide.md).

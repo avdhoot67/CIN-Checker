@@ -108,7 +108,7 @@ However, visually and ergonomically it currently reads as a **functional enginee
 
 ## 7. Design Token Changes
 
-Full token specifications are documented in [docs/design-system.md](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/docs/design-system.md). Summary of key upgrades to `src/styles/tokens.css`:
+Full token specifications are documented in [docs/design-system.md](./design-system.md). Summary of key upgrades to `src/styles/tokens.css`:
 
 | Category | Baseline | Upgraded Token Direction | Rationale |
 | :--- | :--- | :--- | :--- |

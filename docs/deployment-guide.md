@@ -33,7 +33,7 @@
 
 ## 2. Vercel Configuration (`vercel.json`)
 
-All routing, caching, and HTTP security headers are version-controlled in [vercel.json](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/vercel.json):
+All routing, caching, and HTTP security headers are version-controlled in [vercel.json](../vercel.json):
 
 - **SPA Fallback Rewrite:** `/(.*)` → `/index.html` (Vercel serves existing static files in `dist/` first, then rewrites client routes to `/index.html` with `200 OK`).
 - **Global Security Headers (`/(.*)`):**
@@ -86,7 +86,7 @@ All routing, caching, and HTTP security headers are version-controlled in [verce
 
 1. Wait ~30–60 seconds for Vercel to install dependencies, run `tsc -b && vite build`, and publish `dist/`.
 2. Open the generated `https://<project-name>.vercel.app` URL (or branch preview URL `https://<project-name>-git-<branch>-<scope>.vercel.app`).
-3. Execute the 16-point smoke checklist in [docs/preview-deployment-checklist.md](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/docs/preview-deployment-checklist.md).
+3. Execute the 16-point smoke checklist in [docs/preview-deployment-checklist.md](./preview-deployment-checklist.md).
 
 ---
 

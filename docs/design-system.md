@@ -18,7 +18,7 @@
 
 ## 2. Color Tokens (WCAG 2.1 Verified)
 
-All color tokens are defined in `:root` inside [src/styles/tokens.css](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/src/styles/tokens.css).
+All color tokens are defined in `:root` inside [src/styles/tokens.css](../src/styles/tokens.css).
 
 ### Neutral Surfaces & Ink
 

@@ -2,6 +2,12 @@
 
 A privacy-first, 100% client-side browser application for validating and decoding Indian **Corporate Identification Numbers (CINs)** and **Limited Liability Partnership Identification Numbers (LLPINs)**, built for Chartered Accountants, corporate lawyers, business owners, and compliance professionals.
 
+- **Live Deployment (Vercel):** https://cin-checker-jet-chi.vercel.app/
+- **AI Conversation Transcripts & Prompt Log:** [ai-chats/](./ai-chats/)
+- **Demonstration Video:** _(Pending upload — add link before final submission)_
+
+> **Project Attribution:** Independent academic/portfolio internship assignment — not affiliated with any external commercial `filesure.in` entity.
+
 > **Important Compliance Notice:** This tool performs **offline syntactic format validation and reference-code decoding only**. Neither CIN nor LLPIN contains a check digit, and no data is sent to any remote server or MCA API. Always verify entity existence, active status, directors/partners, and current filings on the official MCA21 Master Data portal (`mca.gov.in`).
 
 ---
@@ -42,6 +48,7 @@ npm run dev
 | `npm run lint`          | Run ESLint across `src/` (enforces strict typing, a11y, zero `any`, zero `style={{}}`, pure-domain import boundaries) |
 | `npm run typecheck`     | Run `tsc -b --noEmit`                                                                                                 |
 | `npm run format`        | Format source files with Prettier                                                                                     |
+| `npm run format:check`  | Verify Prettier formatting across the repository without modifying files                                              |
 
 ---
 

@@ -31,6 +31,6 @@ The earlier hosting review preferred Cloudflare Pages primarily because Vercel's
 
 ## 3. Configuration Cleanliness
 
-- Created [vercel.json](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/vercel.json) as the sole hosting configuration.
+- Created [vercel.json](../vercel.json) as the sole hosting configuration.
 - Removed Cloudflare-specific `public/_headers` so no conflicting hosting files exist in the repository or in `dist/`.
-- Preserved [.nvmrc](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/.nvmrc) (`22`) and `package.json` `"engines": { "node": ">=20.19.0" }` for deterministic Node 22 LTS builds on Vercel.
+- Preserved [.nvmrc](../.nvmrc) (`22`) and `package.json` `"engines": { "node": ">=20.19.0" }` for deterministic Node 22 LTS builds on Vercel.

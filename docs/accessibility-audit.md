@@ -10,7 +10,7 @@
 
 | ID | Criterion | Finding | Fix / Status |
 | :--- | :--- | :--- | :--- |
-| **A11Y-01** | WCAG 2.4.1 (Bypass Blocks) | No "Skip to main content" link for keyboard/switch users to bypass the top header. | **Fixed:** Added visually-hidden-until-focused `.skip-link` pointing to `#main-content` in [App.tsx](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/src/App.tsx) and [global.css](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/src/styles/global.css). |
+| **A11Y-01** | WCAG 2.4.1 (Bypass Blocks) | No "Skip to main content" link for keyboard/switch users to bypass the top header. | **Fixed:** Added visually-hidden-until-focused `.skip-link` pointing to `#main-content` in [App.tsx](../src/App.tsx) and [global.css](../src/styles/global.css). |
 | **A11Y-02** | WCAG 1.4.10 (Reflow — `320px`) | Long 65-character full status `<Badge>` inside `DecodedDetailDrawer` used `white-space: nowrap`, risking horizontal clipping at `320px` CSS width. | **Fixed:** Added `wrap` mode to `Badge` (`white-space: normal`) for drawer status banners and `word-break: break-word` on `.offlineTag`. |
 | **A11Y-03** | WCAG 2.1.2 / WAI-ARIA Dialog | `DecodedDetailDrawer` previously lacked a `Tab` / `Shift+Tab` focus trap, `aria-describedby`, and background scroll lock. | **Fixed (Phase 3 UI Pass + Verified Phase 4):** Full focus trap, `aria-modal="true"`, `aria-labelledby`, `aria-describedby`, `Escape` dismissal, CSS-class scroll lock (`body.drawer-open`), and trigger focus restoration verified in `UI-11`. |
 | **A11Y-04** | WCAG 2.5.8 (Target Size) | Mobile sample-notice dismiss button and `ResultsToolbar` pills needed guaranteed `>=44px` tap targets on small screens. | **Fixed:** Enforced `min-height: 44px` on all `<768px` interactive buttons, pills, selects, dismiss controls, and drawer close buttons. |
@@ -21,7 +21,7 @@
 
 ### Perceivable
 
-- **Color Contrast (WCAG 1.4.3 / 1.4.11):** Every foreground/background pair in [tokens.css](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/src/styles/tokens.css) was computed mathematically:
+- **Color Contrast (WCAG 1.4.3 / 1.4.11):** Every foreground/background pair in [tokens.css](../src/styles/tokens.css) was computed mathematically:
   - Primary ink `#0f172a` on `#ffffff`: **`17.85:1`**
   - Secondary ink `#334155` on `#ffffff`: **`10.35:1`**
   - Muted ink `#526071` on `#ffffff` / `#f7f8fa` / `#f1f4f8`: **`6.42:1` / `6.04:1` / `5.82:1`**

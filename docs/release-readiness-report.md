@@ -18,12 +18,12 @@ Every item below is categorized as:
 ## 2. Hosting Configuration & Release Fixes Applied
 
 1. **Vercel Migration (`Verified`):**
-   - Created [vercel.json](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/vercel.json) with `framework: "vite"`, `buildCommand: "npm run build"`, `outputDirectory: "dist"`, SPA rewrite `/(.*) -> /index.html`, all 7 HTTP security headers (CSP, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS, COOP, CORP), immutable `/assets/(.*)` caching, and `no-cache` on `/` and `/index.html`.
+   - Created [vercel.json](../vercel.json) with `framework: "vite"`, `buildCommand: "npm run build"`, `outputDirectory: "dist"`, SPA rewrite `/(.*) -> /index.html`, all 7 HTTP security headers (CSP, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS, COOP, CORP), immutable `/assets/(.*)` caching, and `no-cache` on `/` and `/index.html`.
    - Removed deprecated Cloudflare-specific `public/_headers` so no conflicting hosting configuration or unused `dist/_headers` remains.
 2. **CSP Zero-Network Compatibility (`Verified`):**
-   - Disabled Vite `build.modulePreload.polyfill` in [vite.config.ts](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/vite.config.ts) to eliminate the single polyfill `fetch()` call from `dist/assets/index-*.js`, ensuring zero CSP `connect-src 'none'` violations across all browsers without weakening CSP.
+   - Disabled Vite `build.modulePreload.polyfill` in [vite.config.ts](../vite.config.ts) to eliminate the single polyfill `fetch()` call from `dist/assets/index-*.js`, ensuring zero CSP `connect-src 'none'` violations across all browsers without weakening CSP.
 3. **Deterministic Node.js Build Runtime (`Verified`):**
-   - Kept [.nvmrc](file:///c:/Users/Avdhoot%20Shinde/2024/WebDev/CIN%20Checker/.nvmrc) (`22`) and `package.json` `"engines": { "node": ">=20.19.0" }` so Vercel selects Node `22.x` LTS cleanly.
+   - Kept [.nvmrc](../.nvmrc) (`22`) and `package.json` `"engines": { "node": ">=20.19.0" }` so Vercel selects Node `22.x` LTS cleanly.
 4. **Git Repository Commit State (`Requires manual action`):**
    - Local workspace files remain untracked (`??`) with zero commits on the local branch (`origin` points to `https://github.com/avdhoot67/CIN-Checker.git`). Committing and pushing requires user approval/execution prior to importing in the Vercel Dashboard.
 
